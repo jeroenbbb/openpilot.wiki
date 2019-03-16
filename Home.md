@@ -1,7 +1,8 @@
 **Hardware**
 
 Normally, the software runs on a EON dashcam, running NEOS (like Robot OS, based on Linux) and the dashcam software chffr.
-A Panda OBD-II connector is required to communicate with the CAN interface of a car.
+This hardware has storage and motion sensors.
+A Panda OBD-II connector is required to communicate with the CAN interface of a car. It also has an GPS
 A Giraffe is required to communicate with the radar.
 A parameter is available to skip the Panda: IsPandaAbsent
 
