@@ -3,17 +3,17 @@
 Normally, the software runs on a EON dashcam, running NEOS (like Robot OS, based on Linux) and the dashcam software chffr.
 A Panda OBD-II connector is required to communicate with the CAN interface of a car.
 A Giraffe is required to communicate with the radar.
-A parameter is available to skip the Panda 
+A parameter is available to skip the Panda: IsPandaAbsent
 
-Start processes
+**Start processes**
 selfdrive/manager.py will first compile and load all modules.
 It then starts all basic processes:
-- panda to check on the panda software and perform updates. This process ends
+- pandad to check on the panda software and perform updates. This process ends
 - boardd can be started after panda is finished. Boardd sends the health message (data on the Panda/CAN connection)
 - thermald to check cpu temp and available diskspace
-- gps to generate location message
-- health
-- logmessage
+- gpsd to generate location message
+- geofence
+- logmessaged
 
 Thermald also checks if the car has been started.
 
