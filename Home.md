@@ -15,5 +15,7 @@ A cloudlog prints a text and stores it in ipc://tmp/logmessage
 selfdrive/logmessaged.py reads this file and publishes the Logmessage zmq message
 Severe erros (more than info) are sent to logentries which is a central cloudbased logging database.
 
+selfdri ve/loggerd/publish_log.py uploads messages to a website of your choice.
+selfdrive/loggerd/upload.py compresses files and uploads them to api.commadotai.com/
 
  
