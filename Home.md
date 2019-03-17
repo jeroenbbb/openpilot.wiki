@@ -16,7 +16,7 @@ It then starts all basic processes:
 - geofence
 - logmessaged
 
-Thermald also checks if the car has been started.
+Thermald also checks if the car has been started. If yes, this is signalled in the thermal message and manager.py will start extra processes like radard, calibrationd, controlsd, orbd.
 
 
 
