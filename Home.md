@@ -40,7 +40,7 @@ selfdrive/loggerd/publish_log.py uploads messages to a website of your choice.
 selfdrive/loggerd/upload.py compresses files and uploads them to api.commadotai.com/
 
 **GPS**
-OP uses the internal GPS of the EON (dashcam) and might use an external GPS. GPSD is the standard Linux module to read GPS stuff. I could not find where the GPS and external GPS messages are generated in OP.
+OP uses the internal GPS of the EON (dashcam) and might use an external GPS. GPSD is the standard Linux module to read GPS stuff. locationd.ubloxd.py reads an external GPS.
 The Rpi version of OP uses gps.py to generate the GPS message from an external GPS. The GPS message has position, speed, accuracy and might have height (depends on the GPS hardware).
 
 **Location data**
